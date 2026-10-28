@@ -1,0 +1,24 @@
+#include <iostream>
+#include <omp.h>
+#include <sstream>
+
+using namespace std;
+
+int main() {
+#pragma omp parallel num_threads(4)
+  {
+    // each thread has its own stringstream instance
+    stringstream thread_iterations;
+    
+#pragma omp for schedule(dynamic, 22) // Ursache des Verhaltens ist chunksize von 22, wodurch eine Prozessorkern die ersten 22 Iterationen ausführt
+    for (int i = 0; i < 32; ++i) {
+      // write the iterations of a thread to the stream
+      thread_iterations << i << " ";
+    }
+    // only one thread is allowed to output to the console
+#pragma omp critical
+      cout << "thread " << omp_get_thread_num()
+           << " computed the iterations: "
+           << thread_iterations.str() << endl;
+  }
+}
