@@ -1,0 +1,9 @@
+/Users/richardhofmann/Uni/Studium/Master/5. Semester/AlgorithmEngineering/AlgorithmEngineering/answers/Woche_5/quantpng/build/CMakeFiles/quantpng.dir
+/Users/richardhofmann/Uni/Studium/Master/5. Semester/AlgorithmEngineering/AlgorithmEngineering/answers/Woche_5/quantpng/build/CMakeFiles/edit_cache.dir
+/Users/richardhofmann/Uni/Studium/Master/5. Semester/AlgorithmEngineering/AlgorithmEngineering/answers/Woche_5/quantpng/build/CMakeFiles/rebuild_cache.dir
+/Users/richardhofmann/Uni/Studium/Master/5. Semester/AlgorithmEngineering/AlgorithmEngineering/answers/Woche_5/quantpng/build/lodepng/CMakeFiles/lodepng.dir
+/Users/richardhofmann/Uni/Studium/Master/5. Semester/AlgorithmEngineering/AlgorithmEngineering/answers/Woche_5/quantpng/build/lodepng/CMakeFiles/edit_cache.dir
+/Users/richardhofmann/Uni/Studium/Master/5. Semester/AlgorithmEngineering/AlgorithmEngineering/answers/Woche_5/quantpng/build/lodepng/CMakeFiles/rebuild_cache.dir
+/Users/richardhofmann/Uni/Studium/Master/5. Semester/AlgorithmEngineering/AlgorithmEngineering/answers/Woche_5/quantpng/build/quantize/CMakeFiles/quantize.dir
+/Users/richardhofmann/Uni/Studium/Master/5. Semester/AlgorithmEngineering/AlgorithmEngineering/answers/Woche_5/quantpng/build/quantize/CMakeFiles/edit_cache.dir
+/Users/richardhofmann/Uni/Studium/Master/5. Semester/AlgorithmEngineering/AlgorithmEngineering/answers/Woche_5/quantpng/build/quantize/CMakeFiles/rebuild_cache.dir

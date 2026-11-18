@@ -1,0 +1,8 @@
+/Users/richardhofmann/Uni/Studium/Master/5. Semester/AlgorithmEngineering/AlgorithmEngineering/answers/Woche_5/fizzbuzz/build/CMakeFiles/fizzBuzz_tests.dir
+/Users/richardhofmann/Uni/Studium/Master/5. Semester/AlgorithmEngineering/AlgorithmEngineering/answers/Woche_5/fizzbuzz/build/CMakeFiles/edit_cache.dir
+/Users/richardhofmann/Uni/Studium/Master/5. Semester/AlgorithmEngineering/AlgorithmEngineering/answers/Woche_5/fizzbuzz/build/CMakeFiles/rebuild_cache.dir
+/Users/richardhofmann/Uni/Studium/Master/5. Semester/AlgorithmEngineering/AlgorithmEngineering/answers/Woche_5/fizzbuzz/build/catch/CMakeFiles/edit_cache.dir
+/Users/richardhofmann/Uni/Studium/Master/5. Semester/AlgorithmEngineering/AlgorithmEngineering/answers/Woche_5/fizzbuzz/build/catch/CMakeFiles/rebuild_cache.dir
+/Users/richardhofmann/Uni/Studium/Master/5. Semester/AlgorithmEngineering/AlgorithmEngineering/answers/Woche_5/fizzbuzz/build/fizzbuzz/CMakeFiles/fizzbuzz.dir
+/Users/richardhofmann/Uni/Studium/Master/5. Semester/AlgorithmEngineering/AlgorithmEngineering/answers/Woche_5/fizzbuzz/build/fizzbuzz/CMakeFiles/edit_cache.dir
+/Users/richardhofmann/Uni/Studium/Master/5. Semester/AlgorithmEngineering/AlgorithmEngineering/answers/Woche_5/fizzbuzz/build/fizzbuzz/CMakeFiles/rebuild_cache.dir

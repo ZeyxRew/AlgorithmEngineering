@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/richardhofmann/Uni/Studium/Master/5. Semester/AlgorithmEngineering/AlgorithmEngineering/answers/Woche_5/quantpng/build/cmake_install.cmake",
+		"/Users/richardhofmann/Uni/Studium/Master/5. Semester/AlgorithmEngineering/AlgorithmEngineering/answers/Woche_5/quantpng/build/lodepng/cmake_install.cmake",
+		"/Users/richardhofmann/Uni/Studium/Master/5. Semester/AlgorithmEngineering/AlgorithmEngineering/answers/Woche_5/quantpng/build/quantize/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,2 @@
+/usr/bin/ar qc libquantize.a CMakeFiles/quantize.dir/src/blur.c.o CMakeFiles/quantize.dir/src/kmeans.c.o CMakeFiles/quantize.dir/src/libimagequant.c.o CMakeFiles/quantize.dir/src/mediancut.c.o CMakeFiles/quantize.dir/src/mempool.c.o CMakeFiles/quantize.dir/src/nearest.c.o CMakeFiles/quantize.dir/src/pam.c.o
+/usr/bin/ranlib libquantize.a

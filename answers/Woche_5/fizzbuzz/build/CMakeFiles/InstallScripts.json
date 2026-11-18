@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/richardhofmann/Uni/Studium/Master/5. Semester/AlgorithmEngineering/AlgorithmEngineering/answers/Woche_5/fizzbuzz/build/cmake_install.cmake",
+		"/Users/richardhofmann/Uni/Studium/Master/5. Semester/AlgorithmEngineering/AlgorithmEngineering/answers/Woche_5/fizzbuzz/build/catch/cmake_install.cmake",
+		"/Users/richardhofmann/Uni/Studium/Master/5. Semester/AlgorithmEngineering/AlgorithmEngineering/answers/Woche_5/fizzbuzz/build/fizzbuzz/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
